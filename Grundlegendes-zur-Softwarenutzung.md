@@ -1,7 +1,9 @@
 # Allgemeines:
 
 Bomberfrau ist ein Klon des bekannten Arcade und Konsolenspiels „Bomberman“.  
-Die Software ist dabei nur über einen Online-Multiplayer-Modus spielbar.   
+
+Die Software ist dabei nur über einen Online-Multiplayer-Modus spielbar.  
+ 
 Das Spiel ist ohne eine lokale Installation über die .jar Datei benutzbar und kann über das Internet über die [Github-Webpage](https://github.com/BEJOSCHR/Bomberfrau) des Projektes heruntergeladen werden.
 
 # Systemvoraussetzungen:
