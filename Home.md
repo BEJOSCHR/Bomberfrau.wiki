@@ -1,0 +1,2 @@
+# Willkommen zum Bomberfrau Wiki!
+
